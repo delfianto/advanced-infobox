@@ -10,7 +10,7 @@ export function createMarkdownRenderer(
   owner: Component,
 ): (markdown: string, el: HTMLElement) => Promise<void> {
   return async (markdown, el) => {
-    while (el.firstChild) el.firstChild.remove();
+    el.replaceChildren();
     await MarkdownRenderer.render(app, markdown, el, sourcePath, owner);
   };
 }
