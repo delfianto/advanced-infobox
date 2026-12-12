@@ -70,7 +70,7 @@ refreshes the box (guarded against a mid-edit teardown by an edit-depth latch).
 
 ```bash
 bun run check       # vp fmt --check  +  vp lint     (the -c flags are LOAD-BEARING)
-bun run type-check  # tsc --noEmit    +  svelte-check
+bun run type-check  # tsc --noEmit --runExternalCode + svelte-check
 bun run test        # vitest (via vp)
 bun run build       # vp build → dist/{main.js,styles.css,manifest.json}
 ```

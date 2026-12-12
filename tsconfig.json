@@ -18,6 +18,7 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true
   },
+  "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
   "include": ["src/**/*.ts", "src/**/*.svelte", "test/**/*.ts"],
   "exclude": ["node_modules", "test-vault", "dist"]
 }
