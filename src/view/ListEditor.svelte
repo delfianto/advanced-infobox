@@ -3,11 +3,8 @@
   import { type RenderContext } from "src/view/infobox-state.svelte";
   import { tick } from "svelte";
 
-  const {
-    fieldKey,
-    initial,
-    ctx,
-  }: { fieldKey: string; initial: string[]; ctx: RenderContext } = $props();
+  const { fieldKey, initial, ctx }: { fieldKey: string; initial: string[]; ctx: RenderContext } =
+    $props();
 
   // Local, editable copy of the item texts. The parent wraps this component in
   // a {#key} on the saved list, so an external change remounts us with fresh
@@ -53,7 +50,9 @@
     const root = (event.currentTarget as HTMLElement).closest(".aib-list-edit");
     items.push("");
     await tick();
-    const inputs = [...(root?.querySelectorAll<HTMLInputElement>("input.aib-list-edit-item") ?? [])];
+    const inputs = [
+      ...(root?.querySelectorAll<HTMLInputElement>("input.aib-list-edit-item") ?? []),
+    ];
     inputs.at(-1)?.focus();
   }
 </script>

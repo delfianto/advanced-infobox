@@ -89,7 +89,7 @@
       </ul>
     {:else}
       {#each value.items as item, i (i)}
-        {#if i > 0}<span class="aib-sep">, </span>{/if}{@render fieldValue(item)}
+        {#if i > 0}<span class="aib-sep">,</span>{/if}{@render fieldValue(item)}
       {/each}
     {/if}
   {:else}
@@ -179,53 +179,53 @@
     {/if}
 
     <div class="aib-body">
-    {#if vm.subtitle}
-      <div class="aib-subtitle">{@render md(vm.subtitle)}</div>
-    {/if}
+      {#if vm.subtitle}
+        <div class="aib-subtitle">{@render md(vm.subtitle)}</div>
+      {/if}
 
-    {#if vm.images.length > 0}
-      {#key JSON.stringify(vm.images)}
-        <Carousel images={vm.images} alt={vm.caption ?? vm.title} {ctx} />
-      {/key}
-    {/if}
+      {#if vm.images.length > 0}
+        {#key JSON.stringify(vm.images)}
+          <Carousel images={vm.images} alt={vm.caption ?? vm.title} {ctx} />
+        {/key}
+      {/if}
 
-    {#if vm.caption}
-      <div class="aib-caption">{@render md(vm.caption)}</div>
-    {/if}
+      {#if vm.caption}
+        <div class="aib-caption">{@render md(vm.caption)}</div>
+      {/if}
 
-    {#if vm.bare}
-      <div class="aib-bare">Add properties to this note to populate the infobox.</div>
-    {:else}
-      {#if vm.sections.length > 0}
-        <table class="aib-table">
-          <tbody>
-            {#each vm.sections as section, si (si)}
-              {#if section.label}
-                <tr class="aib-section-row">
-                  <th class="aib-section" colspan="2" scope="colgroup">{section.label}</th>
-                </tr>
-              {/if}
-              {#each section.fields as field (field.key)}
-                <tr>
-                  <th class="aib-label" scope="row">{field.label}</th>
-                  <td class="aib-value">
-                    {#if model.editEnabled && isEditableValue(field.value)}
-                      {@render editor(field)}
-                    {:else}
-                      {@render fieldValue(field.value)}
-                    {/if}
-                  </td>
-                </tr>
+      {#if vm.bare}
+        <div class="aib-bare">Add properties to this note to populate the infobox.</div>
+      {:else}
+        {#if vm.sections.length > 0}
+          <table class="aib-table">
+            <tbody>
+              {#each vm.sections as section, si (si)}
+                {#if section.label}
+                  <tr class="aib-section-row">
+                    <th class="aib-section" colspan="2" scope="colgroup">{section.label}</th>
+                  </tr>
+                {/if}
+                {#each section.fields as field (field.key)}
+                  <tr>
+                    <th class="aib-label" scope="row">{field.label}</th>
+                    <td class="aib-value">
+                      {#if model.editEnabled && isEditableValue(field.value)}
+                        {@render editor(field)}
+                      {:else}
+                        {@render fieldValue(field.value)}
+                      {/if}
+                    </td>
+                  </tr>
+                {/each}
               {/each}
-            {/each}
-          </tbody>
-        </table>
-      {/if}
+            </tbody>
+          </table>
+        {/if}
 
-      {#if tagsMarkdown}
-        <div class="aib-tags">{@render md(tagsMarkdown)}</div>
+        {#if tagsMarkdown}
+          <div class="aib-tags">{@render md(tagsMarkdown)}</div>
+        {/if}
       {/if}
-    {/if}
     </div>
   </div>
 {/if}
