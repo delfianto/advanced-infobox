@@ -6,15 +6,15 @@
       "name": "advanced-infobox",
       "devDependencies": {
         "@codemirror/state": "^6.7.6",
-        "@codemirror/view": "^6.44.3",
-        "@sveltejs/vite-plugin-svelte": "^7.3.3",
+        "@codemirror/view": "^6.44.5",
+        "@sveltejs/vite-plugin-svelte": "^7.4.0",
         "@types/node": "^26.6.12",
         "@voidzero-dev/vite-plus-core": "8.4.5000",
         "builtin-modules": "^5.5.0",
         "obsidian": "^1.16.0",
-        "playwright-core": "^1.66.0",
-        "svelte": "^5.61.0",
-        "svelte-check": "^4.8.0",
+        "playwright-core": "^1.66.1",
+        "svelte": "^5.63.0",
+        "svelte-check": "^4.8.2",
         "tslib": "^2.9.1",
         "typescript": "6.0.3",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
@@ -395,12 +395,12 @@
 
     "@testing-library/dom/aria-query": ["aria-query@5.3.0", "", { "dependencies": { "dequal": "^2.0.3" } }, "sha512-b0P0sZPKtyu8HkeRAfCq0IfURZK+SuwMjY1UXGBU27wpAiTwQAIlq56IbIO+ytk/JjS1fMR14ee5WBBfKi5J6A=="],
 
-    "@vitest/browser/magic-string": ["magic-string@1.5.3", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w=="],
+    "@vitest/browser/magic-string": ["magic-string@1.5.4", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw=="],
 
-    "@vitest/mocker/magic-string": ["magic-string@1.5.3", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w=="],
+    "@vitest/mocker/magic-string": ["magic-string@1.5.4", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw=="],
 
-    "@vitest/snapshot/magic-string": ["magic-string@1.5.3", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w=="],
+    "@vitest/snapshot/magic-string": ["magic-string@1.5.4", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw=="],
 
-    "vitest/magic-string": ["magic-string@1.5.3", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w=="],
+    "vitest/magic-string": ["magic-string@1.5.4", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw=="],
   }
 }
